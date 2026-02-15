@@ -1,0 +1,7 @@
+Campaign_ID,Company,Campaign_Type,Target_Audience,Duration,Channel_Used,Conversion_Rate,Acquisition_Cost,ROI,Location,Language,Clicks,Impressions,Engagement_Score,Customer_Segment,Date,Duration_Days,Cost_Per_Click,CTR,Cost_Per_Impression,Estimated_Conversions
+1,Innovate Industries,Email,Men 18-24,30 days,Google Ads,0.04,16174.0,6.29,Chicago,Spanish,506,1922,6,Health & Wellness,2021-01-01,30,31.964426877470355,26.326742976066598,8.41519250780437,20
+2,NexGen Systems,Email,Women 35-44,60 days,Google Ads,0.12,11566.0,5.61,New York,German,116,7523,7,Fashionistas,2021-02-01,60,99.70689655172414,1.5419380566263459,1.5374185830120963,13
+3,Alpha Innovations,Influencer,Men 25-34,30 days,YouTube,0.07,10200.0,7.18,Los Angeles,French,584,7698,1,Outdoor Adventurers,2021-03-01,30,17.465753424657535,7.586386074305014,1.3250194855806703,40
+4,DataTech Solutions,Display,All Ages,60 days,YouTube,0.11,12724.0,5.55,Miami,Mandarin,217,1820,7,Health & Wellness,2021-04-01,60,58.63594470046083,11.923076923076923,6.991208791208791,23
+5,NexGen Systems,Email,Men 25-34,15 days,YouTube,0.05,16452.0,6.5,Los Angeles,Mandarin,379,4201,3,Health & Wellness,2021-05-01,15,43.4089709762533,9.021661509164485,3.9162104260890263,18
+6,DataTech Solutions,Display,All Ages,15 days,Instagram,0.07,9716.0,4.36,New York,German,100,1643,1,Foodies,2021-06-01,15,97.16,6.086427267194157,5.913572732805843,7
